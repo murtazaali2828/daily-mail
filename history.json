@@ -55,12 +55,10 @@
     "K-D Tree Nearest Neighbor Search",
     "Ukkonen's Algorithm",
     "Centroid Decomposition",
-    "Edmonds' Blossom Algorithm"
+    "Edmonds' Blossom Algorithm",
+    "Bron-Kerbosch Algorithm"
   ],
   "gre_words": [
-    "Inchoate",
-    "Impecunious",
-    "Recondite",
     "Vicissitude",
     "Lugubrious",
     "Nefarious",
@@ -117,7 +115,10 @@
     "Ineffable",
     "Execrable",
     "Limpid",
-    "Salubrious"
+    "Salubrious",
+    "Perfidious",
+    "Dissemble",
+    "Sedulous"
   ],
   "cs_concepts": [
     "Write-Ahead Logging (WAL)",
@@ -175,7 +176,8 @@
     "Memory Barrier (Memory Fence)",
     "Shadow Paging",
     "Write Amplification in Solid-State Drives",
-    "Read Repair in Distributed Databases"
+    "Read Repair in Distributed Databases",
+    "Lease Mechanism in Distributed Systems"
   ],
   "tips": [
     "Clarify Constraints Before Coding",
@@ -234,6 +236,7 @@
     "Isolating Failures with the Bulkhead Pattern",
     "Mitigating Failures with Backoff and Jitter",
     "Utilize Fencing Tokens for Distributed Locking",
-    "Differentiating Hard vs. Soft Real-Time Latency Guarantees"
+    "Differentiating Hard vs. Soft Real-Time Latency Guarantees",
+    "Designing Fallback Paths for External API Dependencies"
   ]
 }
