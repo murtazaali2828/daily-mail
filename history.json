@@ -56,12 +56,10 @@
     "Ukkonen's Algorithm",
     "Centroid Decomposition",
     "Edmonds' Blossom Algorithm",
-    "Bron-Kerbosch Algorithm"
+    "Bron-Kerbosch Algorithm",
+    "Tarjan's Bridge-Finding Algorithm"
   ],
   "gre_words": [
-    "Vicissitude",
-    "Lugubrious",
-    "Nefarious",
     "Truculent",
     "Tenable",
     "Iconoclast",
@@ -118,7 +116,10 @@
     "Salubrious",
     "Perfidious",
     "Dissemble",
-    "Sedulous"
+    "Sedulous",
+    "Intrepid",
+    "Recondite",
+    "Trenchant"
   ],
   "cs_concepts": [
     "Write-Ahead Logging (WAL)",
@@ -177,7 +178,8 @@
     "Shadow Paging",
     "Write Amplification in Solid-State Drives",
     "Read Repair in Distributed Databases",
-    "Lease Mechanism in Distributed Systems"
+    "Lease Mechanism in Distributed Systems",
+    "Load Shedding"
   ],
   "tips": [
     "Clarify Constraints Before Coding",
@@ -237,6 +239,7 @@
     "Mitigating Failures with Backoff and Jitter",
     "Utilize Fencing Tokens for Distributed Locking",
     "Differentiating Hard vs. Soft Real-Time Latency Guarantees",
-    "Designing Fallback Paths for External API Dependencies"
+    "Designing Fallback Paths for External API Dependencies",
+    "Incorporate Cold Storage and Data Lifecycle Strategies"
   ]
 }
