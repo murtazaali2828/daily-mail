@@ -57,12 +57,10 @@
     "Centroid Decomposition",
     "Edmonds' Blossom Algorithm",
     "Bron-Kerbosch Algorithm",
-    "Tarjan's Bridge-Finding Algorithm"
+    "Tarjan's Bridge-Finding Algorithm",
+    "Alias Method"
   ],
   "gre_words": [
-    "Truculent",
-    "Tenable",
-    "Iconoclast",
     "Pugnacious",
     "Mendacious",
     "Querulous",
@@ -119,7 +117,10 @@
     "Sedulous",
     "Intrepid",
     "Recondite",
-    "Trenchant"
+    "Trenchant",
+    "Anachronism",
+    "Nefarious",
+    "Loquacious"
   ],
   "cs_concepts": [
     "Write-Ahead Logging (WAL)",
@@ -179,7 +180,8 @@
     "Write Amplification in Solid-State Drives",
     "Read Repair in Distributed Databases",
     "Lease Mechanism in Distributed Systems",
-    "Load Shedding"
+    "Load Shedding",
+    "Tombstone Pattern in Distributed Storage"
   ],
   "tips": [
     "Clarify Constraints Before Coding",
@@ -240,6 +242,7 @@
     "Utilize Fencing Tokens for Distributed Locking",
     "Differentiating Hard vs. Soft Real-Time Latency Guarantees",
     "Designing Fallback Paths for External API Dependencies",
-    "Incorporate Cold Storage and Data Lifecycle Strategies"
+    "Incorporate Cold Storage and Data Lifecycle Strategies",
+    "Establishing Clear API Deprecation Strategies"
   ]
 }
