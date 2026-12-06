@@ -58,12 +58,10 @@
     "Edmonds' Blossom Algorithm",
     "Bron-Kerbosch Algorithm",
     "Tarjan's Bridge-Finding Algorithm",
-    "Alias Method"
+    "Alias Method",
+    "Jarvis March (Gift Wrapping Algorithm)"
   ],
   "gre_words": [
-    "Pugnacious",
-    "Mendacious",
-    "Querulous",
     "Opprobrium",
     "Effrontery",
     "Invective",
@@ -120,7 +118,10 @@
     "Trenchant",
     "Anachronism",
     "Nefarious",
-    "Loquacious"
+    "Loquacious",
+    "Grandiloquent",
+    "Truculent",
+    "Perspicuity"
   ],
   "cs_concepts": [
     "Write-Ahead Logging (WAL)",
@@ -181,10 +182,10 @@
     "Read Repair in Distributed Databases",
     "Lease Mechanism in Distributed Systems",
     "Load Shedding",
-    "Tombstone Pattern in Distributed Storage"
+    "Tombstone Pattern in Distributed Storage",
+    "Paxos Consensus Algorithm"
   ],
   "tips": [
-    "Clarify Constraints Before Coding",
     "Think Out Loud During Coding Interviews",
     "Highlight Bottlenecks Before Writing System Code",
     "Quantify Impact with Metrics",
@@ -243,6 +244,7 @@
     "Differentiating Hard vs. Soft Real-Time Latency Guarantees",
     "Designing Fallback Paths for External API Dependencies",
     "Incorporate Cold Storage and Data Lifecycle Strategies",
-    "Establishing Clear API Deprecation Strategies"
+    "Establishing Clear API Deprecation Strategies",
+    "Discussing Data Schema Evolution in NoSQL Systems"
   ]
 }
