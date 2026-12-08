@@ -1,6 +1,5 @@
 {
   "algorithms": [
-    "Floyd-Warshall Algorithm",
     "Kadane's Algorithm",
     "Boyer-Moore Majority Vote Algorithm",
     "Tarjan's Strongly Connected Components Algorithm",
@@ -59,12 +58,10 @@
     "Bron-Kerbosch Algorithm",
     "Tarjan's Bridge-Finding Algorithm",
     "Alias Method",
-    "Jarvis March (Gift Wrapping Algorithm)"
+    "Jarvis March (Gift Wrapping Algorithm)",
+    "Needleman-Wunsch Algorithm"
   ],
   "gre_words": [
-    "Opprobrium",
-    "Effrontery",
-    "Invective",
     "Ignominious",
     "Meretricious",
     "Punctilious",
@@ -121,10 +118,12 @@
     "Loquacious",
     "Grandiloquent",
     "Truculent",
-    "Perspicuity"
+    "Perspicuity",
+    "Pulchritude",
+    "Proclivity",
+    "Supercilious"
   ],
   "cs_concepts": [
-    "Write-Ahead Logging (WAL)",
     "Consistent Hashing",
     "LSM-Tree (Log-Structured Merge-Tree)",
     "Two-Phase Commit Protocol (2PC)",
@@ -183,10 +182,10 @@
     "Lease Mechanism in Distributed Systems",
     "Load Shedding",
     "Tombstone Pattern in Distributed Storage",
-    "Paxos Consensus Algorithm"
+    "Paxos Consensus Algorithm",
+    "Strangler Fig Pattern"
   ],
   "tips": [
-    "Think Out Loud During Coding Interviews",
     "Highlight Bottlenecks Before Writing System Code",
     "Quantify Impact with Metrics",
     "Structure Behavioral Answers with the STAR Method",
@@ -245,6 +244,7 @@
     "Designing Fallback Paths for External API Dependencies",
     "Incorporate Cold Storage and Data Lifecycle Strategies",
     "Establishing Clear API Deprecation Strategies",
-    "Discussing Data Schema Evolution in NoSQL Systems"
+    "Discussing Data Schema Evolution in NoSQL Systems",
+    "Proactively Address Data Lineage and Auditability"
   ]
 }
