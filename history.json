@@ -1,6 +1,5 @@
 {
   "algorithms": [
-    "Kadane's Algorithm",
     "Boyer-Moore Majority Vote Algorithm",
     "Tarjan's Strongly Connected Components Algorithm",
     "Reservoir Sampling",
@@ -59,12 +58,10 @@
     "Tarjan's Bridge-Finding Algorithm",
     "Alias Method",
     "Jarvis March (Gift Wrapping Algorithm)",
-    "Needleman-Wunsch Algorithm"
+    "Needleman-Wunsch Algorithm",
+    "Floyd-Warshall Algorithm"
   ],
   "gre_words": [
-    "Ignominious",
-    "Meretricious",
-    "Punctilious",
     "Surreptitious",
     "Phlegmatic",
     "Abstruse",
@@ -121,10 +118,12 @@
     "Perspicuity",
     "Pulchritude",
     "Proclivity",
-    "Supercilious"
+    "Supercilious",
+    "Apocryphal",
+    "Vicissitude",
+    "Equivocate"
   ],
   "cs_concepts": [
-    "Consistent Hashing",
     "LSM-Tree (Log-Structured Merge-Tree)",
     "Two-Phase Commit Protocol (2PC)",
     "Bloom Filter",
@@ -183,10 +182,10 @@
     "Load Shedding",
     "Tombstone Pattern in Distributed Storage",
     "Paxos Consensus Algorithm",
-    "Strangler Fig Pattern"
+    "Strangler Fig Pattern",
+    "Write-Ahead Logging (WAL)"
   ],
   "tips": [
-    "Highlight Bottlenecks Before Writing System Code",
     "Quantify Impact with Metrics",
     "Structure Behavioral Answers with the STAR Method",
     "Ask Strategic Questions at the End of the Interview",
@@ -245,6 +244,7 @@
     "Incorporate Cold Storage and Data Lifecycle Strategies",
     "Establishing Clear API Deprecation Strategies",
     "Discussing Data Schema Evolution in NoSQL Systems",
-    "Proactively Address Data Lineage and Auditability"
+    "Proactively Address Data Lineage and Auditability",
+    "Mitigating the Thundering Herd Problem"
   ]
 }
