@@ -1,6 +1,5 @@
 {
   "algorithms": [
-    "Boyer-Moore Majority Vote Algorithm",
     "Tarjan's Strongly Connected Components Algorithm",
     "Reservoir Sampling",
     "Rabin-Karp Algorithm",
@@ -59,12 +58,10 @@
     "Alias Method",
     "Jarvis March (Gift Wrapping Algorithm)",
     "Needleman-Wunsch Algorithm",
-    "Floyd-Warshall Algorithm"
+    "Floyd-Warshall Algorithm",
+    "Fast Fourier Transform (FFT)"
   ],
   "gre_words": [
-    "Surreptitious",
-    "Phlegmatic",
-    "Abstruse",
     "Profligate",
     "Turpitude",
     "Penurious",
@@ -121,10 +118,12 @@
     "Supercilious",
     "Apocryphal",
     "Vicissitude",
-    "Equivocate"
+    "Equivocate",
+    "Ignominious",
+    "Mendacious",
+    "Verisimilitude"
   ],
   "cs_concepts": [
-    "LSM-Tree (Log-Structured Merge-Tree)",
     "Two-Phase Commit Protocol (2PC)",
     "Bloom Filter",
     "CAP Theorem (Brewer's Theorem)",
@@ -183,10 +182,10 @@
     "Tombstone Pattern in Distributed Storage",
     "Paxos Consensus Algorithm",
     "Strangler Fig Pattern",
-    "Write-Ahead Logging (WAL)"
+    "Write-Ahead Logging (WAL)",
+    "Consistent Hashing"
   ],
   "tips": [
-    "Quantify Impact with Metrics",
     "Structure Behavioral Answers with the STAR Method",
     "Ask Strategic Questions at the End of the Interview",
     "Mastering System Design Trade-off Justifications",
@@ -245,6 +244,7 @@
     "Establishing Clear API Deprecation Strategies",
     "Discussing Data Schema Evolution in NoSQL Systems",
     "Proactively Address Data Lineage and Auditability",
-    "Mitigating the Thundering Herd Problem"
+    "Mitigating the Thundering Herd Problem",
+    "Highlight Code Testability and Modular Design"
   ]
 }
