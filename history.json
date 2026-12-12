@@ -1,6 +1,5 @@
 {
   "algorithms": [
-    "Tarjan's Strongly Connected Components Algorithm",
     "Reservoir Sampling",
     "Rabin-Karp Algorithm",
     "Quickselect",
@@ -59,12 +58,10 @@
     "Jarvis March (Gift Wrapping Algorithm)",
     "Needleman-Wunsch Algorithm",
     "Floyd-Warshall Algorithm",
-    "Fast Fourier Transform (FFT)"
+    "Fast Fourier Transform (FFT)",
+    "Boyer-Moore Majority Vote Algorithm"
   ],
   "gre_words": [
-    "Profligate",
-    "Turpitude",
-    "Penurious",
     "Alacrity",
     "Fastidious",
     "Castigate",
@@ -121,10 +118,12 @@
     "Equivocate",
     "Ignominious",
     "Mendacious",
-    "Verisimilitude"
+    "Verisimilitude",
+    "Abstruse",
+    "Banal",
+    "Cogent"
   ],
   "cs_concepts": [
-    "Two-Phase Commit Protocol (2PC)",
     "Bloom Filter",
     "CAP Theorem (Brewer's Theorem)",
     "Token Bucket Algorithm",
@@ -183,10 +182,10 @@
     "Paxos Consensus Algorithm",
     "Strangler Fig Pattern",
     "Write-Ahead Logging (WAL)",
-    "Consistent Hashing"
+    "Consistent Hashing",
+    "Merkle Tree"
   ],
   "tips": [
-    "Structure Behavioral Answers with the STAR Method",
     "Ask Strategic Questions at the End of the Interview",
     "Mastering System Design Trade-off Justifications",
     "Perform Back-of-the-Envelope Estimation",
@@ -245,6 +244,7 @@
     "Discussing Data Schema Evolution in NoSQL Systems",
     "Proactively Address Data Lineage and Auditability",
     "Mitigating the Thundering Herd Problem",
-    "Highlight Code Testability and Modular Design"
+    "Highlight Code Testability and Modular Design",
+    "Ensure Event Reliability with the Transactional Outbox Pattern"
   ]
 }
