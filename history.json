@@ -1,6 +1,5 @@
 {
   "algorithms": [
-    "Reservoir Sampling",
     "Rabin-Karp Algorithm",
     "Quickselect",
     "Kahn's Algorithm",
@@ -59,12 +58,10 @@
     "Needleman-Wunsch Algorithm",
     "Floyd-Warshall Algorithm",
     "Fast Fourier Transform (FFT)",
-    "Boyer-Moore Majority Vote Algorithm"
+    "Boyer-Moore Majority Vote Algorithm",
+    "Kadane's Algorithm"
   ],
   "gre_words": [
-    "Alacrity",
-    "Fastidious",
-    "Castigate",
     "Umbrage",
     "Perfunctory",
     "Numinous",
@@ -121,10 +118,12 @@
     "Verisimilitude",
     "Abstruse",
     "Banal",
-    "Cogent"
+    "Cogent",
+    "Inchoate",
+    "Penury",
+    "Tenable"
   ],
   "cs_concepts": [
-    "Bloom Filter",
     "CAP Theorem (Brewer's Theorem)",
     "Token Bucket Algorithm",
     "Circuit Breaker Pattern",
@@ -183,10 +182,10 @@
     "Strangler Fig Pattern",
     "Write-Ahead Logging (WAL)",
     "Consistent Hashing",
-    "Merkle Tree"
+    "Merkle Tree",
+    "ANSI SQL Transaction Isolation Levels"
   ],
   "tips": [
-    "Ask Strategic Questions at the End of the Interview",
     "Mastering System Design Trade-off Justifications",
     "Perform Back-of-the-Envelope Estimation",
     "Handle Edge Cases Explicitly",
@@ -245,6 +244,7 @@
     "Proactively Address Data Lineage and Auditability",
     "Mitigating the Thundering Herd Problem",
     "Highlight Code Testability and Modular Design",
-    "Ensure Event Reliability with the Transactional Outbox Pattern"
+    "Ensure Event Reliability with the Transactional Outbox Pattern",
+    "Leverage Contract Testing for Microservice Interfaces"
   ]
 }
