@@ -1,6 +1,5 @@
 {
   "algorithms": [
-    "Rabin-Karp Algorithm",
     "Quickselect",
     "Kahn's Algorithm",
     "Union-Find (Disjoint Set Union)",
@@ -59,12 +58,10 @@
     "Floyd-Warshall Algorithm",
     "Fast Fourier Transform (FFT)",
     "Boyer-Moore Majority Vote Algorithm",
-    "Kadane's Algorithm"
+    "Kadane's Algorithm",
+    "Tarjan's Strongly Connected Components Algorithm"
   ],
   "gre_words": [
-    "Umbrage",
-    "Perfunctory",
-    "Numinous",
     "Tergiversate",
     "Puerile",
     "Exculpate",
@@ -121,10 +118,12 @@
     "Cogent",
     "Inchoate",
     "Penury",
-    "Tenable"
+    "Tenable",
+    "Fastidious",
+    "Profligate",
+    "Enervate"
   ],
   "cs_concepts": [
-    "CAP Theorem (Brewer's Theorem)",
     "Token Bucket Algorithm",
     "Circuit Breaker Pattern",
     "B+ Tree Indexing",
@@ -183,10 +182,10 @@
     "Write-Ahead Logging (WAL)",
     "Consistent Hashing",
     "Merkle Tree",
-    "ANSI SQL Transaction Isolation Levels"
+    "ANSI SQL Transaction Isolation Levels",
+    "Bloom Filter"
   ],
   "tips": [
-    "Mastering System Design Trade-off Justifications",
     "Perform Back-of-the-Envelope Estimation",
     "Handle Edge Cases Explicitly",
     "Dry Run Your Code with Concrete Examples",
@@ -245,6 +244,7 @@
     "Mitigating the Thundering Herd Problem",
     "Highlight Code Testability and Modular Design",
     "Ensure Event Reliability with the Transactional Outbox Pattern",
-    "Leverage Contract Testing for Microservice Interfaces"
+    "Leverage Contract Testing for Microservice Interfaces",
+    "Balancing Soft Deletes and Hard Deletes in Schema Design"
   ]
 }
