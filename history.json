@@ -1,6 +1,5 @@
 {
   "algorithms": [
-    "Quickselect",
     "Kahn's Algorithm",
     "Union-Find (Disjoint Set Union)",
     "A* Search Algorithm",
@@ -59,12 +58,10 @@
     "Fast Fourier Transform (FFT)",
     "Boyer-Moore Majority Vote Algorithm",
     "Kadane's Algorithm",
-    "Tarjan's Strongly Connected Components Algorithm"
+    "Tarjan's Strongly Connected Components Algorithm",
+    "Rabin-Karp Algorithm"
   ],
   "gre_words": [
-    "Tergiversate",
-    "Puerile",
-    "Exculpate",
     "Sybarite",
     "Perspicacious",
     "Equanimity",
@@ -121,10 +118,12 @@
     "Tenable",
     "Fastidious",
     "Profligate",
-    "Enervate"
+    "Enervate",
+    "Alacrity",
+    "Propinquity",
+    "Disparate"
   ],
   "cs_concepts": [
-    "Token Bucket Algorithm",
     "Circuit Breaker Pattern",
     "B+ Tree Indexing",
     "Gossip Protocol",
@@ -183,10 +182,10 @@
     "Consistent Hashing",
     "Merkle Tree",
     "ANSI SQL Transaction Isolation Levels",
-    "Bloom Filter"
+    "Bloom Filter",
+    "Hierarchical Navigable Small World (HNSW)"
   ],
   "tips": [
-    "Perform Back-of-the-Envelope Estimation",
     "Handle Edge Cases Explicitly",
     "Dry Run Your Code with Concrete Examples",
     "Architect for Graceful Degradation",
@@ -245,6 +244,7 @@
     "Highlight Code Testability and Modular Design",
     "Ensure Event Reliability with the Transactional Outbox Pattern",
     "Leverage Contract Testing for Microservice Interfaces",
-    "Balancing Soft Deletes and Hard Deletes in Schema Design"
+    "Balancing Soft Deletes and Hard Deletes in Schema Design",
+    "Explicitly Address Single Points of Failure and Mitigations"
   ]
 }
