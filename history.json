@@ -1,6 +1,5 @@
 {
   "algorithms": [
-    "Kahn's Algorithm",
     "Union-Find (Disjoint Set Union)",
     "A* Search Algorithm",
     "Manacher's Algorithm",
@@ -59,12 +58,10 @@
     "Boyer-Moore Majority Vote Algorithm",
     "Kadane's Algorithm",
     "Tarjan's Strongly Connected Components Algorithm",
-    "Rabin-Karp Algorithm"
+    "Rabin-Karp Algorithm",
+    "Reservoir Sampling"
   ],
   "gre_words": [
-    "Sybarite",
-    "Perspicacious",
-    "Equanimity",
     "Assiduous",
     "Pellucid",
     "Insouciant",
@@ -121,10 +118,12 @@
     "Enervate",
     "Alacrity",
     "Propinquity",
-    "Disparate"
+    "Disparate",
+    "Umbrage",
+    "Hegemony",
+    "Recalcitrant"
   ],
   "cs_concepts": [
-    "Circuit Breaker Pattern",
     "B+ Tree Indexing",
     "Gossip Protocol",
     "Vector Clocks",
@@ -183,10 +182,10 @@
     "Merkle Tree",
     "ANSI SQL Transaction Isolation Levels",
     "Bloom Filter",
-    "Hierarchical Navigable Small World (HNSW)"
+    "Hierarchical Navigable Small World (HNSW)",
+    "Two-Phase Commit (2PC) Protocol"
   ],
   "tips": [
-    "Handle Edge Cases Explicitly",
     "Dry Run Your Code with Concrete Examples",
     "Architect for Graceful Degradation",
     "Proactively Discuss Observability and Telemetry",
@@ -245,6 +244,7 @@
     "Ensure Event Reliability with the Transactional Outbox Pattern",
     "Leverage Contract Testing for Microservice Interfaces",
     "Balancing Soft Deletes and Hard Deletes in Schema Design",
-    "Explicitly Address Single Points of Failure and Mitigations"
+    "Explicitly Address Single Points of Failure and Mitigations",
+    "Frame System Sizing via Back-of-the-Envelope Estimation"
   ]
 }
