@@ -1,6 +1,5 @@
 {
   "algorithms": [
-    "Union-Find (Disjoint Set Union)",
     "A* Search Algorithm",
     "Manacher's Algorithm",
     "Fenwick Tree (Binary Indexed Tree)",
@@ -59,12 +58,10 @@
     "Kadane's Algorithm",
     "Tarjan's Strongly Connected Components Algorithm",
     "Rabin-Karp Algorithm",
-    "Reservoir Sampling"
+    "Reservoir Sampling",
+    "Quickselect Algorithm"
   ],
   "gre_words": [
-    "Assiduous",
-    "Pellucid",
-    "Insouciant",
     "Obdurate",
     "Blandishment",
     "Protean",
@@ -121,10 +118,12 @@
     "Disparate",
     "Umbrage",
     "Hegemony",
-    "Recalcitrant"
+    "Recalcitrant",
+    "Mercurial",
+    "Invidious",
+    "Lugubrious"
   ],
   "cs_concepts": [
-    "B+ Tree Indexing",
     "Gossip Protocol",
     "Vector Clocks",
     "Count-Min Sketch",
@@ -183,10 +182,10 @@
     "ANSI SQL Transaction Isolation Levels",
     "Bloom Filter",
     "Hierarchical Navigable Small World (HNSW)",
-    "Two-Phase Commit (2PC) Protocol"
+    "Two-Phase Commit (2PC) Protocol",
+    "Translation Lookaside Buffer (TLB)"
   ],
   "tips": [
-    "Dry Run Your Code with Concrete Examples",
     "Architect for Graceful Degradation",
     "Proactively Discuss Observability and Telemetry",
     "Design for Idempotency in Distributed APIs",
@@ -245,6 +244,7 @@
     "Leverage Contract Testing for Microservice Interfaces",
     "Balancing Soft Deletes and Hard Deletes in Schema Design",
     "Explicitly Address Single Points of Failure and Mitigations",
-    "Frame System Sizing via Back-of-the-Envelope Estimation"
+    "Frame System Sizing via Back-of-the-Envelope Estimation",
+    "Framing Software Architecture with Threat Modeling"
   ]
 }
