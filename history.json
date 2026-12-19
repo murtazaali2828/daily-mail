@@ -1,6 +1,5 @@
 {
   "algorithms": [
-    "A* Search Algorithm",
     "Manacher's Algorithm",
     "Fenwick Tree (Binary Indexed Tree)",
     "Floyd's Cycle-Finding Algorithm",
@@ -59,12 +58,10 @@
     "Tarjan's Strongly Connected Components Algorithm",
     "Rabin-Karp Algorithm",
     "Reservoir Sampling",
-    "Quickselect Algorithm"
+    "Quickselect Algorithm",
+    "Karger's Algorithm"
   ],
   "gre_words": [
-    "Obdurate",
-    "Blandishment",
-    "Protean",
     "Calumny",
     "Pusillanimous",
     "Sanguine",
@@ -121,10 +118,12 @@
     "Recalcitrant",
     "Mercurial",
     "Invidious",
-    "Lugubrious"
+    "Lugubrious",
+    "Pellucid",
+    "Castigate",
+    "Exculpate"
   ],
   "cs_concepts": [
-    "Gossip Protocol",
     "Vector Clocks",
     "Count-Min Sketch",
     "Read-Copy-Update (RCU)",
@@ -183,10 +182,10 @@
     "Bloom Filter",
     "Hierarchical Navigable Small World (HNSW)",
     "Two-Phase Commit (2PC) Protocol",
-    "Translation Lookaside Buffer (TLB)"
+    "Translation Lookaside Buffer (TLB)",
+    "Ring Buffer (Circular Buffer)"
   ],
   "tips": [
-    "Architect for Graceful Degradation",
     "Proactively Discuss Observability and Telemetry",
     "Design for Idempotency in Distributed APIs",
     "Lead with Trade-Off Analysis in Architectural Discussions",
@@ -245,6 +244,7 @@
     "Balancing Soft Deletes and Hard Deletes in Schema Design",
     "Explicitly Address Single Points of Failure and Mitigations",
     "Frame System Sizing via Back-of-the-Envelope Estimation",
-    "Framing Software Architecture with Threat Modeling"
+    "Framing Software Architecture with Threat Modeling",
+    "Standardize API Errors with RFC 7807 Problem Details"
   ]
 }
