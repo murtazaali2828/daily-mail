@@ -1,6 +1,5 @@
 {
   "algorithms": [
-    "Manacher's Algorithm",
     "Fenwick Tree (Binary Indexed Tree)",
     "Floyd's Cycle-Finding Algorithm",
     "Monotonic Stack",
@@ -59,12 +58,10 @@
     "Rabin-Karp Algorithm",
     "Reservoir Sampling",
     "Quickselect Algorithm",
-    "Karger's Algorithm"
+    "Karger's Algorithm",
+    "Heap's Algorithm"
   ],
   "gre_words": [
-    "Calumny",
-    "Pusillanimous",
-    "Sanguine",
     "Inscrutable",
     "Peregrination",
     "Noxious",
@@ -121,10 +118,12 @@
     "Lugubrious",
     "Pellucid",
     "Castigate",
-    "Exculpate"
+    "Exculpate",
+    "Iconoclast",
+    "Assiduous",
+    "Insouciant"
   ],
   "cs_concepts": [
-    "Vector Clocks",
     "Count-Min Sketch",
     "Read-Copy-Update (RCU)",
     "PACELC Theorem",
@@ -183,10 +182,10 @@
     "Hierarchical Navigable Small World (HNSW)",
     "Two-Phase Commit (2PC) Protocol",
     "Translation Lookaside Buffer (TLB)",
-    "Ring Buffer (Circular Buffer)"
+    "Ring Buffer (Circular Buffer)",
+    "Gossip Protocol"
   ],
   "tips": [
-    "Proactively Discuss Observability and Telemetry",
     "Design for Idempotency in Distributed APIs",
     "Lead with Trade-Off Analysis in Architectural Discussions",
     "Demonstrate Product-Minded Thinking in System Design",
@@ -245,6 +244,7 @@
     "Explicitly Address Single Points of Failure and Mitigations",
     "Frame System Sizing via Back-of-the-Envelope Estimation",
     "Framing Software Architecture with Threat Modeling",
-    "Standardize API Errors with RFC 7807 Problem Details"
+    "Standardize API Errors with RFC 7807 Problem Details",
+    "Validate Traffic Realistically with Shadow Deployments"
   ]
 }
