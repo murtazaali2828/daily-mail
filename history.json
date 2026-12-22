@@ -1,6 +1,5 @@
 {
   "algorithms": [
-    "Fenwick Tree (Binary Indexed Tree)",
     "Floyd's Cycle-Finding Algorithm",
     "Monotonic Stack",
     "Kosaraju's Algorithm",
@@ -59,12 +58,10 @@
     "Reservoir Sampling",
     "Quickselect Algorithm",
     "Karger's Algorithm",
-    "Heap's Algorithm"
+    "Heap's Algorithm",
+    "Manacher's Algorithm"
   ],
   "gre_words": [
-    "Inscrutable",
-    "Peregrination",
-    "Noxious",
     "Ephemeral",
     "Sycophant",
     "Anomalous",
@@ -121,10 +118,12 @@
     "Exculpate",
     "Iconoclast",
     "Assiduous",
-    "Insouciant"
+    "Insouciant",
+    "Pusillanimous",
+    "Querulous",
+    "Redoubtable"
   ],
   "cs_concepts": [
-    "Count-Min Sketch",
     "Read-Copy-Update (RCU)",
     "PACELC Theorem",
     "HyperLogLog",
@@ -183,10 +182,10 @@
     "Two-Phase Commit (2PC) Protocol",
     "Translation Lookaside Buffer (TLB)",
     "Ring Buffer (Circular Buffer)",
-    "Gossip Protocol"
+    "Gossip Protocol",
+    "LSM-Tree Compaction Strategies"
   ],
   "tips": [
-    "Design for Idempotency in Distributed APIs",
     "Lead with Trade-Off Analysis in Architectural Discussions",
     "Demonstrate Product-Minded Thinking in System Design",
     "Explicitly Address Cache Invalidation Strategies",
@@ -245,6 +244,7 @@
     "Frame System Sizing via Back-of-the-Envelope Estimation",
     "Framing Software Architecture with Threat Modeling",
     "Standardize API Errors with RFC 7807 Problem Details",
-    "Validate Traffic Realistically with Shadow Deployments"
+    "Validate Traffic Realistically with Shadow Deployments",
+    "Designing for Graceful Degradation under Heavy Load"
   ]
 }
