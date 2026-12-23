@@ -1,6 +1,5 @@
 {
   "algorithms": [
-    "Floyd's Cycle-Finding Algorithm",
     "Monotonic Stack",
     "Kosaraju's Algorithm",
     "Bellman-Ford Algorithm",
@@ -59,12 +58,10 @@
     "Quickselect Algorithm",
     "Karger's Algorithm",
     "Heap's Algorithm",
-    "Manacher's Algorithm"
+    "Manacher's Algorithm",
+    "BK-Tree for Fast Levenshtein Distance Searching"
   ],
   "gre_words": [
-    "Ephemeral",
-    "Sycophant",
-    "Anomalous",
     "Effulgent",
     "Laconic",
     "Abnegation",
@@ -121,10 +118,12 @@
     "Insouciant",
     "Pusillanimous",
     "Querulous",
-    "Redoubtable"
+    "Redoubtable",
+    "Obdurate",
+    "Punctilious",
+    "Desiccate"
   ],
   "cs_concepts": [
-    "Read-Copy-Update (RCU)",
     "PACELC Theorem",
     "HyperLogLog",
     "Saga Pattern",
@@ -183,10 +182,10 @@
     "Translation Lookaside Buffer (TLB)",
     "Ring Buffer (Circular Buffer)",
     "Gossip Protocol",
-    "LSM-Tree Compaction Strategies"
+    "LSM-Tree Compaction Strategies",
+    "Count-Min Sketch"
   ],
   "tips": [
-    "Lead with Trade-Off Analysis in Architectural Discussions",
     "Demonstrate Product-Minded Thinking in System Design",
     "Explicitly Address Cache Invalidation Strategies",
     "Prioritize Backward Compatibility in API Design",
@@ -245,6 +244,7 @@
     "Framing Software Architecture with Threat Modeling",
     "Standardize API Errors with RFC 7807 Problem Details",
     "Validate Traffic Realistically with Shadow Deployments",
-    "Designing for Graceful Degradation under Heavy Load"
+    "Designing for Graceful Degradation under Heavy Load",
+    "Enforce API Idempotency via Client Deduplication Keys"
   ]
 }
