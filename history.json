@@ -1,6 +1,5 @@
 {
   "algorithms": [
-    "Kosaraju's Algorithm",
     "Bellman-Ford Algorithm",
     "Hierholzer's Algorithm",
     "Graham Scan Algorithm",
@@ -59,12 +58,10 @@
     "Heap's Algorithm",
     "Manacher's Algorithm",
     "BK-Tree for Fast Levenshtein Distance Searching",
-    "Fenwick Tree (Binary Indexed Tree)"
+    "Fenwick Tree (Binary Indexed Tree)",
+    "Kahn's Algorithm"
   ],
   "gre_words": [
-    "Munificent",
-    "Intransigent",
-    "Ineffable",
     "Execrable",
     "Limpid",
     "Salubrious",
@@ -121,10 +118,12 @@
     "Desiccate",
     "Perfunctory",
     "Sycophant",
-    "Perspicacious"
+    "Perspicacious",
+    "Sybarite",
+    "Blandishment",
+    "Nugatory"
   ],
   "cs_concepts": [
-    "HyperLogLog",
     "Saga Pattern",
     "Structural Sharing in Persistent Data Structures",
     "Event Sourcing",
@@ -183,10 +182,10 @@
     "Gossip Protocol",
     "LSM-Tree Compaction Strategies",
     "Count-Min Sketch",
-    "Vector Clocks"
+    "Vector Clocks",
+    "Read-Copy-Update (RCU)"
   ],
   "tips": [
-    "Explicitly Address Cache Invalidation Strategies",
     "Prioritize Backward Compatibility in API Design",
     "Emphasize Failure Mode Analysis in System Design",
     "Frame Architecture with Financial Constraints",
@@ -245,6 +244,7 @@
     "Validate Traffic Realistically with Shadow Deployments",
     "Designing for Graceful Degradation under Heavy Load",
     "Enforce API Idempotency via Client Deduplication Keys",
-    "Address Observability (Metrics, Logs, Traces) Explicitly"
+    "Address Observability (Metrics, Logs, Traces) Explicitly",
+    "Align Service Boundaries with DDD Bounded Contexts"
   ]
 }
